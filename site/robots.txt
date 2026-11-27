@@ -1,0 +1,3 @@
+# Preview environment. Pages carry X-Robots-Tag: noindex.
+User-agent: *
+Allow: /
