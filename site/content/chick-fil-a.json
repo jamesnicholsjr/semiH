@@ -1,0 +1,119 @@
+{
+  "slug": "chick-fil-a",
+  "name": "Chick-fil-A",
+  "seo": {
+    "title": "Healthier Chick-fil-A Orders That Keep What You Love | SemiHealthy",
+    "description": "Five Chick-fil-A orders built around what you actually came for: the waffle fries, the original sandwich, the nuggets, the sauce or the biscuit. One small tweak each, and exactly what to say at the counter.",
+    "h1": "Chick-fil-A, just a little healthier.",
+    "intro": "Five orders built around the thing you came for. Pick a craving and we'll hand you the exact order, one practical tweak, and a plain reason why."
+  },
+  "notes": [
+    "Most Chick-fil-A restaurants are closed on Sundays.",
+    "Breakfast is served in the morning only; end times vary by location.",
+    "Menus and portions vary by location. Check allergens with the restaurant."
+  ],
+  "nutritionSource": "https://www.chick-fil-a.com/nutrition-allergens",
+  "orders": [
+    {
+      "id": "waffle-fries",
+      "craving": "Keep the waffle fries",
+      "cravingShort": "Waffle fries",
+      "headline": "Keep the fries.",
+      "accent": "honey",
+      "items": [
+        { "qty": "1", "name": "Grilled Chicken Sandwich" },
+        { "qty": "Small", "name": "Waffle Potato Fries" },
+        { "qty": "1", "name": "Water" }
+      ],
+      "keep": "Your waffle fries, in a small.",
+      "tweak": "Grilled chicken sandwich instead of the breaded one.",
+      "why": "The fries stay. The sandwich skips the breading and the fryer and still brings plenty of protein, so lunch holds you longer.",
+      "availability": "All day after breakfast.",
+      "nutrition": { "calories": null, "protein_g": null, "fiber_g": null, "sodium_mg": null, "added_sugar_g": null },
+      "sourceUrl": "https://www.chick-fil-a.com/nutrition-allergens",
+      "verifiedOn": null,
+      "verificationStatus": "needs-review"
+    },
+    {
+      "id": "fried-sandwich",
+      "craving": "Keep the fried chicken sandwich",
+      "cravingShort": "The original sandwich",
+      "headline": "Keep the original.",
+      "accent": "paprika",
+      "items": [
+        { "qty": "1", "name": "Chick-fil-A Chicken Sandwich" },
+        { "qty": "1", "name": "Fruit Cup" },
+        { "qty": "1", "name": "Unsweetened Iced Tea" }
+      ],
+      "keep": "The original sandwich, pickles and all.",
+      "tweak": "Fruit cup instead of fries.",
+      "why": "One fried thing per tray is plenty. Fruit adds fiber and something fresh, and the sandwich stays exactly how you like it.",
+      "availability": "All day after breakfast.",
+      "nutrition": { "calories": null, "protein_g": null, "fiber_g": null, "sodium_mg": null, "added_sugar_g": null },
+      "sourceUrl": "https://www.chick-fil-a.com/nutrition-allergens",
+      "verifiedOn": null,
+      "verificationStatus": "needs-review"
+    },
+    {
+      "id": "nuggets",
+      "craving": "Keep the nuggets",
+      "cravingShort": "Nuggets",
+      "headline": "Keep the crunch.",
+      "accent": "sage",
+      "items": [
+        { "qty": "8-count", "name": "Chick-fil-A Nuggets" },
+        { "qty": "1", "name": "Side Salad" },
+        { "qty": "1", "name": "Unsweetened Iced Tea" }
+      ],
+      "keep": "Eight classic breaded nuggets.",
+      "tweak": "Side salad instead of fries.",
+      "why": "You keep the crunch you came for and add vegetables and fiber, so it eats like a meal instead of a snack.",
+      "availability": "All day after breakfast. Side salad availability varies by location.",
+      "nutrition": { "calories": null, "protein_g": null, "fiber_g": null, "sodium_mg": null, "added_sugar_g": null },
+      "sourceUrl": "https://www.chick-fil-a.com/nutrition-allergens",
+      "verifiedOn": null,
+      "verificationStatus": "needs-review"
+    },
+    {
+      "id": "sauce",
+      "craving": "Keep the favorite sauce",
+      "cravingShort": "The sauce",
+      "headline": "Keep the sauce.",
+      "accent": "apricot",
+      "items": [
+        { "qty": "12-count", "name": "Grilled Nuggets" },
+        { "qty": "1", "name": "Chick-fil-A Sauce" },
+        { "qty": "1", "name": "Fruit Cup" },
+        { "qty": "1", "name": "Water" }
+      ],
+      "keep": "Chick-fil-A Sauce. All of it.",
+      "tweak": "Dip grilled nuggets instead of breaded.",
+      "why": "The sauce is the flavor you're after. Grilled nuggets give it a lean, protein-heavy base, so one cup goes a long way.",
+      "availability": "All day after breakfast.",
+      "nutrition": { "calories": null, "protein_g": null, "fiber_g": null, "sodium_mg": null, "added_sugar_g": null },
+      "sourceUrl": "https://www.chick-fil-a.com/nutrition-allergens",
+      "verifiedOn": null,
+      "verificationStatus": "needs-review"
+    },
+    {
+      "id": "biscuit",
+      "craving": "Keep the breakfast biscuit",
+      "cravingShort": "Breakfast biscuit",
+      "headline": "Keep the biscuit.",
+      "accent": "butter",
+      "items": [
+        { "qty": "1", "name": "Chick-fil-A Chicken Biscuit" },
+        { "qty": "1", "name": "Fruit Cup" },
+        { "qty": "1", "name": "Coffee" }
+      ],
+      "keep": "The buttermilk biscuit with the chicken inside.",
+      "tweak": "Fruit cup instead of hash browns.",
+      "why": "The biscuit is the treat. Hash browns would be a second fried side; fruit adds fiber and keeps the morning lighter.",
+      "availability": "Breakfast hours only.",
+      "nutrition": { "calories": null, "protein_g": null, "fiber_g": null, "sodium_mg": null, "added_sugar_g": null },
+      "sourceUrl": "https://www.chick-fil-a.com/nutrition-allergens",
+      "verifiedOn": null,
+      "verificationStatus": "needs-review"
+    }
+  ]
+}

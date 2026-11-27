@@ -1,0 +1,17 @@
+{
+  "name": "semihealthy",
+  "private": true,
+  "description": "SemiHealthyLife.com — static site (Concept D). No runtime dependencies.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node site/build.mjs",
+    "build:preview": "SH_ENV=preview node site/build.mjs",
+    "serve": "python3 -m http.server 8765 --directory dist",
+    "test:deploy": "bash deploy/tests/simulate-cpanel-deploy.sh",
+    "test:apache": "bash deploy/tests/apache-routing-test.sh",
+    "test:site": "node site/tests/render.mjs",
+    "check:secrets": "bash deploy/check-secrets.sh",
+    "release:preview": "bash deploy/build-preview-branch.sh"
+  }
+}

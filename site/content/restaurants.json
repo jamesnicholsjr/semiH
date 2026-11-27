@@ -1,0 +1,8 @@
+[
+  { "slug": "chick-fil-a", "name": "Chick-fil-A", "status": "live", "cravings": ["Waffle fries", "Fried chicken sandwich", "Nuggets", "The sauce", "Breakfast biscuit"] },
+  { "slug": "starbucks", "name": "Starbucks", "status": "next", "cravings": ["Caramel macchiato", "Vanilla latte", "Chai", "Frappuccino", "Sweet cold brew"] },
+  { "slug": "costco", "name": "Costco Food Court", "short": "Costco", "status": "next", "cravings": ["Pizza", "Hot dog", "Chicken bake", "Ice cream", "Pizza and dessert"] },
+  { "slug": "whole-foods", "name": "Whole Foods Hot Bar", "short": "Whole Foods", "status": "next", "cravings": ["Mac and cheese", "Fried chicken", "Mashed potatoes", "Pasta", "Pizza"] },
+  { "slug": "chipotle", "name": "Chipotle", "status": "next", "cravings": ["Queso", "Chips", "Burrito", "Guacamole", "Classic bowl"] },
+  { "slug": "shake-shack", "name": "Shake Shack", "status": "next", "cravings": ["ShackBurger", "Fries", "Milkshake", "Fried chicken", "Double burger"] }
+]

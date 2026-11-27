@@ -1,0 +1,24 @@
+name: Preview smoke test
+# Read-only checks of https://preview.semihealthylife.com after a deploy, plus a guard that
+# https://semihealthylife.com is still the existing site. Run from the Actions tab, or push the smoke-preview branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: [smoke-preview]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - name: Expected commit (from the preview branch)
+        id: expect
+        run: |
+          git fetch -q --depth=1 origin preview
+          echo "commit=$(git show origin/preview:site/version.json | sed -n 's/.*"commit": "\([^"]*\)".*/\1/p')" >> "$GITHUB_OUTPUT"
+      - name: Smoke test
+        run: bash deploy/smoke-test.sh https://preview.semihealthylife.com "${{ steps.expect.outputs.commit }}"

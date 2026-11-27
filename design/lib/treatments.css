@@ -1,0 +1,20 @@
+/* Illustration treatments — one drawing, three renderings */
+.art { display: block; width: 100%; height: auto; overflow: visible; }
+.art .cast { fill: #1b2a1f; opacity: .10; }
+
+/* PAPER — editorial print: no outlines, grain, quiet linework */
+.art-paper .body { filter: url(#grain); }
+.art-paper .hl { opacity: .85; }
+
+/* INK — confident black linework, flat fills, offset silhouette */
+.art-ink .body .f { stroke: var(--ink, #16130E); stroke-width: 2.6px; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.art-ink .body .f[fill="none"] { stroke: var(--ink, #16130E); }
+.art-ink .body .ln { stroke: var(--ink, #16130E); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+.art-ink .body .hl { opacity: .9; }
+.art-ink .cast { display: none; }
+.art-ink .silo * { fill: var(--silo, #E04A2B) !important; stroke: var(--silo, #E04A2B) !important; stroke-width: 2.6px; vector-effect: non-scaling-stroke; opacity: 1 !important; fill-opacity: 1 !important; }
+.art-ink .silo .tx, .art-ink .silo .hl, .art-ink .silo .ln, .art-ink .silo .mk, .art-ink .silo .cast { display: none; }
+
+/* RENDER — product-like: tonal shading, soft ground shadow, no lines */
+.art-render .ln { opacity: .55; }
+.art-render .cast { opacity: .18; fill: #000; }

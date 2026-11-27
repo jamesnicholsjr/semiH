@@ -1,0 +1,51 @@
+name: CI
+# Every push to develop and every pull request: secrets scan, both builds, deploy rehearsal,
+# real-Apache routing/HTTPS test, and the browser interaction suite (desktop + mobile).
+on:
+  push:
+    branches: [develop]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Secret scan
+        run: bash deploy/check-secrets.sh
+      - name: Production build
+        run: node site/build.mjs
+      - name: Preview build
+        run: SH_ENV=preview SH_OUT=/tmp/preview node site/build.mjs
+      - name: cPanel deploy rehearsal (simulated Bluehost account)
+        run: |
+          git config --global user.email ci@example.com && git config --global user.name ci
+          bash deploy/tests/simulate-cpanel-deploy.sh
+      - name: Apache routing + HTTPS test
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq apache2 >/dev/null
+          sudo systemctl stop apache2 || true
+          bash deploy/tests/apache-routing-test.sh
+      - name: Browser interaction suite
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0 >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+          (cd dist && python3 -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1
+          RENDER_DIR=/tmp/renders node site/tests/render.mjs
+          ! grep -q '^FAIL' /tmp/renders/checks.txt
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: /tmp/renders
+          retention-days: 7

@@ -1,0 +1,29 @@
+# Build output (the preview branch carries built files; develop never does)
+/dist/
+/renders/
+node_modules/
+
+# Secrets — never commit. Credentials live on the server or in GitHub Secrets only.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*_deploy
+*_deploy.pub
+config.php
+secrets.*
+*.sql
+*.sql.gz
+*.tar.gz
+backups/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
