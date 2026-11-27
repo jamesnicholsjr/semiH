@@ -7,4 +7,4 @@
 - Production (https://semihealthylife.com) is not deployed from this repo.
 
 Read **CLAUDE.md** (rules + workflow) and **DEPLOY_BLUEHOST.md** (server runbook).
-`master` is a frozen 2024 template snapshot (tag `legacy-2024-template`).
+`master` is a frozen 2024 template snapshot (commit `3176c68`).

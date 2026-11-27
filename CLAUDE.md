@@ -16,7 +16,7 @@ The approved design is **Concept D** (`site/`). Do not redesign it without James
    Run `bash deploy/check-secrets.sh` before every commit. Credentials live on the server (outside web roots) or in GitHub Secrets.
 5. **No new monthly costs.** Only existing Bluehost hosting, the domain, GitHub's free tier and free/open-source tools.
    No paid APIs, CDNs, CMSs, databases, image services or hosting upgrades without James's explicit approval.
-6. **`master` is a frozen legacy snapshot** (2024 Canvas template, tag `legacy-2024-template`). Never commit to it, rewrite it or delete it.
+6. **`master` is a frozen legacy snapshot** (2024 Canvas template, commit `3176c68`). Never commit to it, rewrite it or delete it.
 7. **Nutrition integrity:** never fabricate nutrition values. Numbers stay `null` until verified against the restaurant's
    official guide (record `sourceUrl`, `verifiedOn`, `verificationStatus`). No allergy/medical safety claims.
 8. Don't touch `~/.ssh/config`, existing SSH keys, `~/repositories/nichols-app`, `~/plan.nichols.com` or `~/nichols-config`.
